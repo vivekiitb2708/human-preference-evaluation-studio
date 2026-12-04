@@ -4,6 +4,41 @@
 
 An AI-assisted learning project for collecting structured human preferences between two candidate responses. It supports the **data collection stage** of RLHF, not reward-model training or policy optimization. All 150 practice pairs are synthetic, generated from five templates (30 variants each); reference preferences are constructed labels, not independently collected human judgments. No live LLM responses or real annotation results are included.
 
+## PreferenceLab — interactive browser demo
+
+**150 synthetic response pairs · 5 categories · 4 weighted dimensions**
+
+Try a complete annotation workflow without installing Python: compare responses, assign independent rubric scores, select a preference, write a rationale, and save feedback. The dashboard calculates category coverage, preference distribution, rubric overrides and raw agreement across reviewer aliases with overlapping non-skip labels.
+
+### Launch locally
+
+From the repository root:
+
+```sh
+python -m http.server 8001 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/).
+
+For public hosting, enable GitHub Pages from main / (root) in repository settings. The expected public demo path is [PreferenceLab](https://vivekiitb2708.github.io/human-preference-evaluation-studio/web/) once deployed.
+
+### Architecture
+
+```mermaid
+flowchart LR
+ D[Synthetic response pairs] --> U[Annotation workspace]
+ U --> R[Weighted rubric]
+ R --> H[Human preference and rationale]
+ H --> S[Browser localStorage]
+ S --> A[Progress and agreement analytics]
+ S --> E[JSONL export]
+```
+
+The browser version uses localStorage, not the original SQLite database. Feedback is saved on the visitor's device and is not shared with the repository owner. Export includes only the selected reviewer alias. No preloaded annotation outcomes, live LLM results, or actual RLHF training are claimed. Aliases do not establish independent reviewer identities. Do not enter confidential data; the reference labels remain accessible in the public dataset.
+
+The original Python/SQLite version below remains available. Run `node web/test.js` to check the browser scoring, validation, agreement and record replacement logic. The cross-platform CI workflow also runs the existing 25 Python tests. Browser interaction testing is separate.
+
+
 ## Run (Python 3.10+; no dependencies)
 
 ```sh
@@ -42,7 +77,7 @@ written feedback and persistent annotation storage.
 
 ## Testing
 
-25 automated local tests passed, including HTTP integration tests for serving the dashboard, fetching pairs, saving/exporting annotations and rejecting invalid input. Browser visual/interaction testing was not performed. The supplied GitHub Actions workflow runs tests on push, pull request or manual dispatch; Windows and Ubuntu runs have passed.
+25 automated local tests passed, including HTTP integration tests for serving the dashboard, fetching pairs, saving/exporting annotations and rejecting invalid input. The original local interface has been manually demonstrated (see screenshot); automated browser interaction testing has not been performed. The supplied GitHub Actions workflow runs tests on push, pull request or manual dispatch; Windows and Ubuntu runs have passed.
 
 ## Limitations and contributions
 
