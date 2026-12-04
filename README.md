@@ -1,5 +1,7 @@
 # RLHF & Human Preference Annotation Studio
 
+[![Python Tests](https://github.com/vivekiitb2708/human-preference-evaluation-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/human-preference-evaluation-studio/actions/workflows/tests.yml)
+
 An AI-assisted learning project for collecting structured human preferences between two candidate responses. It supports the **data collection stage** of RLHF, not reward-model training or policy optimization. All 150 practice pairs are synthetic, generated from five templates (30 variants each); reference preferences are constructed labels, not independently collected human judgments. No live LLM responses or real annotation results are included.
 
 ## Run (Python 3.10+; no dependencies)
@@ -34,8 +36,13 @@ Scores are weighted means on a 1–5 scale. A final preference is human-selected
 
 ## Testing
 
-25 automated local tests passed, including HTTP integration tests for serving the dashboard, fetching pairs, saving/exporting annotations and rejecting invalid input. Browser visual/interaction testing was not performed. The supplied GitHub Actions workflow runs tests on push, pull request or manual dispatch; remote execution is not yet verified.
+25 automated local tests passed, including HTTP integration tests for serving the dashboard, fetching pairs, saving/exporting annotations and rejecting invalid input. Browser visual/interaction testing was not performed. The supplied GitHub Actions workflow runs tests on push, pull request or manual dispatch; Windows and Ubuntu runs have passed.
 
 ## Limitations and contributions
 
 This is a trusted-local-user prototype bound to loopback, not a secure multi-user production service. No authentication, access control, reviewer qualification, audit history, or model training. Annotations contain aliases and rationales; do not enter sensitive data or commit the SQLite database/export. The simple templated pairs have obvious errors and are not representative of difficult preference tasks. Weights are illustrative, not validated. Actual reviewer agreement requires independent reviewers. Initial code, tests, synthetic dataset and docs were generated with AI assistance. Document your own independent validation and changes before presenting this as a portfolio achievement.
+
+
+## Continuous integration
+
+All 25 tests passed on both Windows and Ubuntu using Python 3.12. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
