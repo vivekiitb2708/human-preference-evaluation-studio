@@ -9,6 +9,7 @@ An AI-assisted learning project for collecting structured human preferences betw
 **150 synthetic response pairs · 5 categories · 4 weighted dimensions**
 
 Try a complete annotation workflow without installing Python: compare responses, assign independent rubric scores, select a preference, write a rationale, and save feedback. The dashboard calculates category coverage, preference distribution, rubric overrides and raw agreement across reviewer aliases with overlapping non-skip labels.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_PreferenceLab-00897B?style=for-the-badge)](https://vivekiitb2708.github.io/human-preference-evaluation-studio/web/)
 
 ### Launch locally
 
