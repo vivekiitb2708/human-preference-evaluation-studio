@@ -29,7 +29,13 @@ Open http://127.0.0.1:8000 in your browser. On Windows use `py` if `python` is u
 | Clarity | 15% | Confusing | Understandable | Clear and appropriate |
 
 Scores are weighted means on a 1–5 scale. A final preference is human-selected, not forced by the numeric score; disagreements with the rubric recommendation are recorded as overrides (except skip). Scores are required even on skip; exclude skip rows from training and agreement analyses. Raw agreement compares all distinct reviewer pairs with overlapping non-skip labels. It is not Cohen's kappa and does not correct for chance. No overlap yields null, not zero. Reviewer aliases are not authenticated.
+## Interactive Annotation Dashboard
 
+![RLHF Annotation Dashboard](rlhf-dashboard.png)
+
+Working application demonstrating response comparison,
+weighted quality scoring, human preference selection,
+written feedback and persistent annotation storage.
 ## Data and architecture
 
 `generate_dataset.py` creates `data/pairs.json`; 75 reference preferences favor A and 75 B. The dashboard API hides reference labels and notes, but the public dataset contains them. This is practice blinding, not a secure held-out test. Response order is fixed, not randomized per reviewer. `rubric.py` implements validation, weighted scoring and agreement. `storage.py` uses parameterized SQLite queries and a composite primary key. `app.py` serves JSON endpoints and the browser dashboard; `dashboard.html` renders the comparison UI. `/export` emits one JSON object per line, including pair ID, reviewer alias, scores, preference, rationale and timestamp. Join exported IDs to the dataset for prompt and response text; do not treat skips or ties as binary preference examples without an explicit policy.
