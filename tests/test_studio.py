@@ -51,11 +51,19 @@ class ApiTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.server=ThreadingHTTPServer(('127.0.0.1',0),handler(Store(Path(self.tmp.name)/'db.sqlite')));self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.url=f'http://127.0.0.1:{self.server.server_port}'
     def tearDown(self):self.server.shutdown();self.server.server_close();self.thread.join();self.tmp.cleanup()
     def post(self,p):return urllib.request.urlopen(urllib.request.Request(self.url+'/api/annotations',data=json.dumps(p).encode(),headers={'Content-Type':'application/json'}))
-    def test_dashboard(self):self.assertIn(b'Human Preference Evaluation Studio',urllib.request.urlopen(self.url).read())
-    def test_pairs(self):self.assertEqual(len(json.load(urllib.request.urlopen(self.url+'/api/pairs'))['pairs']),150)
+    def test_dashboard(self):
+        with urllib.request.urlopen(self.url) as response:
+            self.assertIn(b'Human Preference Evaluation Studio',response.read())
+    def test_pairs(self):
+        with urllib.request.urlopen(self.url+'/api/pairs') as response:
+            self.assertEqual(len(json.load(response)['pairs']),150)
     def test_save_export(self):
-        self.assertTrue(json.load(self.post(payload()))['saved']);self.assertEqual(json.loads(urllib.request.urlopen(self.url+'/export').read())['preference'],'A')
+        with self.post(payload()) as response:
+            self.assertTrue(json.load(response)['saved'])
+        with urllib.request.urlopen(self.url+'/export') as response:
+            self.assertEqual(json.loads(response.read())['preference'],'A')
     def test_invalid(self):
         with self.assertRaises(urllib.error.HTTPError) as e:self.post({})
-        self.assertEqual(e.exception.code,400)
+        with e.exception as response:
+            self.assertEqual(response.code,400)
 if __name__=='__main__':unittest.main()
