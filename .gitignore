@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite*
+*.db-journal
+*.db-wal
+*.db-shm
+*.jsonl
+*.zip
