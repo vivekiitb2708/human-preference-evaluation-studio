@@ -1,0 +1,44 @@
+test_dashboard (test_studio.ApiTests.test_dashboard) ... 127.0.0.1 - - [04/Dec/2026 07:30:13] "GET / HTTP/1.1" 200 -
+ok
+test_invalid (test_studio.ApiTests.test_invalid) ... 127.0.0.1 - - [04/Dec/2026 07:30:14] "POST /api/annotations HTTP/1.1" 400 -
+ok
+test_pairs (test_studio.ApiTests.test_pairs) ... 127.0.0.1 - - [04/Dec/2026 07:30:14] "GET /api/pairs HTTP/1.1" 200 -
+/usr/lib/python3.13/json/decoder.py:361: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f0790bb50>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/decoder.py:361: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f077257b0>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/decoder.py:361: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f077258a0>
+  obj, end = self.scan_once(s, idx)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_save_export (test_studio.ApiTests.test_save_export) ... 127.0.0.1 - - [04/Dec/2026 07:30:15] "POST /api/annotations HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 07:30:15] "GET /export HTTP/1.1" 200 -
+ok
+test_balanced (test_studio.DataTests.test_balanced) ... ok
+test_blind (test_studio.DataTests.test_blind) ... ok
+test_categories (test_studio.DataTests.test_categories) ... ok
+test_count (test_studio.DataTests.test_count) ... ok
+test_reproducibility (test_studio.DataTests.test_reproducibility) ... ok
+test_unique (test_studio.DataTests.test_unique) ... ok
+test_agreement (test_studio.RubricTests.test_agreement) ... ok
+test_agreement_none (test_studio.RubricTests.test_agreement_none) ... ok
+test_bad_fields (test_studio.RubricTests.test_bad_fields) ... ok
+test_invalid_scores (test_studio.RubricTests.test_invalid_scores) ... ok
+test_max (test_studio.RubricTests.test_max) ... ok
+test_min (test_studio.RubricTests.test_min) ... ok
+test_missing_dimension (test_studio.RubricTests.test_missing_dimension) ... ok
+test_override (test_studio.RubricTests.test_override) ... ok
+test_skip (test_studio.RubricTests.test_skip) ... ok
+test_skip_excluded (test_studio.RubricTests.test_skip_excluded) ... ok
+test_tie (test_studio.RubricTests.test_tie) ... ok
+test_valid (test_studio.RubricTests.test_valid) ... ok
+test_weighted (test_studio.RubricTests.test_weighted) ... ok
+test_persistence (test_studio.StorageTests.test_persistence) ... ok
+test_upsert (test_studio.StorageTests.test_upsert) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.051s
+
+OK

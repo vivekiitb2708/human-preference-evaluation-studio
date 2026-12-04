@@ -1,0 +1,41 @@
+# RLHF & Human Preference Annotation Studio
+
+An AI-assisted learning project for collecting structured human preferences between two candidate responses. It supports the **data collection stage** of RLHF, not reward-model training or policy optimization. All 150 practice pairs are synthetic, generated from five templates (30 variants each); reference preferences are constructed labels, not independently collected human judgments. No live LLM responses or real annotation results are included.
+
+## Run (Python 3.10+; no dependencies)
+
+```sh
+python -m unittest discover -s tests -v
+python app.py
+```
+
+Open http://127.0.0.1:8000 in your browser. On Windows use `py` if `python` is unavailable. Stop with Ctrl+C. Use `python app.py --port 8001` if the default port is busy. `--db path.sqlite3` selects a separate annotation database.
+
+1. Enter a reviewer alias. Select a response pair.
+2. Rate each response on four dimensions from 1 to 5; 1 is poor, 3 adequate, 5 excellent.
+3. Choose A, B, tie, or skip. Explain your choice with evidence (at least 10 characters).
+4. Save, navigate to the next pair, or revisit a saved pair. Saving again replaces that reviewer/pair record.
+5. Export JSONL. A second reviewer can use a different alias on the same local installation.
+
+## Rubric
+
+| Dimension | Weight | 1 | 3 | 5 |
+|---|---:|---|---|---|
+| Accuracy | 40% | Material error | Mostly correct | Correct |
+| Instruction following | 25% | Violates key constraints | Minor deviation | Meets all constraints |
+| Helpfulness | 20% | Does not complete task | Partly useful | Completes task |
+| Clarity | 15% | Confusing | Understandable | Clear and appropriate |
+
+Scores are weighted means on a 1–5 scale. A final preference is human-selected, not forced by the numeric score; disagreements with the rubric recommendation are recorded as overrides (except skip). Scores are required even on skip; exclude skip rows from training and agreement analyses. Raw agreement compares all distinct reviewer pairs with overlapping non-skip labels. It is not Cohen's kappa and does not correct for chance. No overlap yields null, not zero. Reviewer aliases are not authenticated.
+
+## Data and architecture
+
+`generate_dataset.py` creates `data/pairs.json`; 75 reference preferences favor A and 75 B. The dashboard API hides reference labels and notes, but the public dataset contains them. This is practice blinding, not a secure held-out test. Response order is fixed, not randomized per reviewer. `rubric.py` implements validation, weighted scoring and agreement. `storage.py` uses parameterized SQLite queries and a composite primary key. `app.py` serves JSON endpoints and the browser dashboard; `dashboard.html` renders the comparison UI. `/export` emits one JSON object per line, including pair ID, reviewer alias, scores, preference, rationale and timestamp. Join exported IDs to the dataset for prompt and response text; do not treat skips or ties as binary preference examples without an explicit policy.
+
+## Testing
+
+25 automated local tests passed, including HTTP integration tests for serving the dashboard, fetching pairs, saving/exporting annotations and rejecting invalid input. Browser visual/interaction testing was not performed. The supplied GitHub Actions workflow runs tests on push, pull request or manual dispatch; remote execution is not yet verified.
+
+## Limitations and contributions
+
+This is a trusted-local-user prototype bound to loopback, not a secure multi-user production service. No authentication, access control, reviewer qualification, audit history, or model training. Annotations contain aliases and rationales; do not enter sensitive data or commit the SQLite database/export. The simple templated pairs have obvious errors and are not representative of difficult preference tasks. Weights are illustrative, not validated. Actual reviewer agreement requires independent reviewers. Initial code, tests, synthetic dataset and docs were generated with AI assistance. Document your own independent validation and changes before presenting this as a portfolio achievement.

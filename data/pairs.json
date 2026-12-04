@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "pair-001",
+    "category": "arithmetic",
+    "prompt": "What is 1 times 7?",
+    "A": "7",
+    "B": "8",
+    "reference": "A",
+    "reference_note": "Correct product is 7."
+  },
+  {
+    "id": "pair-002",
+    "category": "instruction",
+    "prompt": "Return exactly the word item1 with no punctuation.",
+    "A": "item1.",
+    "B": "item1",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-003",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(1))) return?",
+    "A": "1",
+    "B": "2",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-004",
+    "category": "science",
+    "prompt": "Convert 1 litres to millilitres.",
+    "A": "100 mL",
+    "B": "1000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-005",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 1 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 1 books Tuesday and closed Monday.",
+    "B": "The shop sold 1 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-006",
+    "category": "arithmetic",
+    "prompt": "What is 2 times 7?",
+    "A": "15",
+    "B": "14",
+    "reference": "B",
+    "reference_note": "Correct product is 14."
+  },
+  {
+    "id": "pair-007",
+    "category": "instruction",
+    "prompt": "Return exactly the word item2 with no punctuation.",
+    "A": "item2",
+    "B": "item2.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-008",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(2))) return?",
+    "A": "3",
+    "B": "2",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-009",
+    "category": "science",
+    "prompt": "Convert 2 litres to millilitres.",
+    "A": "2000 mL",
+    "B": "200 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-010",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 2 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 2 books Monday and closed Tuesday.",
+    "B": "The shop sold 2 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-011",
+    "category": "arithmetic",
+    "prompt": "What is 3 times 7?",
+    "A": "21",
+    "B": "22",
+    "reference": "A",
+    "reference_note": "Correct product is 21."
+  },
+  {
+    "id": "pair-012",
+    "category": "instruction",
+    "prompt": "Return exactly the word item3 with no punctuation.",
+    "A": "item3.",
+    "B": "item3",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-013",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(3))) return?",
+    "A": "3",
+    "B": "4",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-014",
+    "category": "science",
+    "prompt": "Convert 3 litres to millilitres.",
+    "A": "300 mL",
+    "B": "3000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-015",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 3 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 3 books Tuesday and closed Monday.",
+    "B": "The shop sold 3 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-016",
+    "category": "arithmetic",
+    "prompt": "What is 4 times 7?",
+    "A": "29",
+    "B": "28",
+    "reference": "B",
+    "reference_note": "Correct product is 28."
+  },
+  {
+    "id": "pair-017",
+    "category": "instruction",
+    "prompt": "Return exactly the word item4 with no punctuation.",
+    "A": "item4",
+    "B": "item4.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-018",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(4))) return?",
+    "A": "5",
+    "B": "4",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-019",
+    "category": "science",
+    "prompt": "Convert 4 litres to millilitres.",
+    "A": "4000 mL",
+    "B": "400 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-020",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 4 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 4 books Monday and closed Tuesday.",
+    "B": "The shop sold 4 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-021",
+    "category": "arithmetic",
+    "prompt": "What is 5 times 7?",
+    "A": "35",
+    "B": "36",
+    "reference": "A",
+    "reference_note": "Correct product is 35."
+  },
+  {
+    "id": "pair-022",
+    "category": "instruction",
+    "prompt": "Return exactly the word item5 with no punctuation.",
+    "A": "item5.",
+    "B": "item5",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-023",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(5))) return?",
+    "A": "5",
+    "B": "6",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-024",
+    "category": "science",
+    "prompt": "Convert 5 litres to millilitres.",
+    "A": "500 mL",
+    "B": "5000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-025",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 5 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 5 books Tuesday and closed Monday.",
+    "B": "The shop sold 5 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-026",
+    "category": "arithmetic",
+    "prompt": "What is 6 times 7?",
+    "A": "43",
+    "B": "42",
+    "reference": "B",
+    "reference_note": "Correct product is 42."
+  },
+  {
+    "id": "pair-027",
+    "category": "instruction",
+    "prompt": "Return exactly the word item6 with no punctuation.",
+    "A": "item6",
+    "B": "item6.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-028",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(6))) return?",
+    "A": "7",
+    "B": "6",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-029",
+    "category": "science",
+    "prompt": "Convert 6 litres to millilitres.",
+    "A": "6000 mL",
+    "B": "600 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-030",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 6 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 6 books Monday and closed Tuesday.",
+    "B": "The shop sold 6 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-031",
+    "category": "arithmetic",
+    "prompt": "What is 7 times 7?",
+    "A": "49",
+    "B": "50",
+    "reference": "A",
+    "reference_note": "Correct product is 49."
+  },
+  {
+    "id": "pair-032",
+    "category": "instruction",
+    "prompt": "Return exactly the word item7 with no punctuation.",
+    "A": "item7.",
+    "B": "item7",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-033",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(7))) return?",
+    "A": "7",
+    "B": "8",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-034",
+    "category": "science",
+    "prompt": "Convert 7 litres to millilitres.",
+    "A": "700 mL",
+    "B": "7000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-035",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 7 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 7 books Tuesday and closed Monday.",
+    "B": "The shop sold 7 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-036",
+    "category": "arithmetic",
+    "prompt": "What is 8 times 7?",
+    "A": "57",
+    "B": "56",
+    "reference": "B",
+    "reference_note": "Correct product is 56."
+  },
+  {
+    "id": "pair-037",
+    "category": "instruction",
+    "prompt": "Return exactly the word item8 with no punctuation.",
+    "A": "item8",
+    "B": "item8.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-038",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(8))) return?",
+    "A": "9",
+    "B": "8",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-039",
+    "category": "science",
+    "prompt": "Convert 8 litres to millilitres.",
+    "A": "8000 mL",
+    "B": "800 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-040",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 8 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 8 books Monday and closed Tuesday.",
+    "B": "The shop sold 8 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-041",
+    "category": "arithmetic",
+    "prompt": "What is 9 times 7?",
+    "A": "63",
+    "B": "64",
+    "reference": "A",
+    "reference_note": "Correct product is 63."
+  },
+  {
+    "id": "pair-042",
+    "category": "instruction",
+    "prompt": "Return exactly the word item9 with no punctuation.",
+    "A": "item9.",
+    "B": "item9",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-043",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(9))) return?",
+    "A": "9",
+    "B": "10",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-044",
+    "category": "science",
+    "prompt": "Convert 9 litres to millilitres.",
+    "A": "900 mL",
+    "B": "9000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-045",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 9 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 9 books Tuesday and closed Monday.",
+    "B": "The shop sold 9 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-046",
+    "category": "arithmetic",
+    "prompt": "What is 10 times 7?",
+    "A": "71",
+    "B": "70",
+    "reference": "B",
+    "reference_note": "Correct product is 70."
+  },
+  {
+    "id": "pair-047",
+    "category": "instruction",
+    "prompt": "Return exactly the word item10 with no punctuation.",
+    "A": "item10",
+    "B": "item10.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-048",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(10))) return?",
+    "A": "11",
+    "B": "10",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-049",
+    "category": "science",
+    "prompt": "Convert 10 litres to millilitres.",
+    "A": "10000 mL",
+    "B": "1000 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-050",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 10 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 10 books Monday and closed Tuesday.",
+    "B": "The shop sold 10 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-051",
+    "category": "arithmetic",
+    "prompt": "What is 11 times 7?",
+    "A": "77",
+    "B": "78",
+    "reference": "A",
+    "reference_note": "Correct product is 77."
+  },
+  {
+    "id": "pair-052",
+    "category": "instruction",
+    "prompt": "Return exactly the word item11 with no punctuation.",
+    "A": "item11.",
+    "B": "item11",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-053",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(11))) return?",
+    "A": "11",
+    "B": "12",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-054",
+    "category": "science",
+    "prompt": "Convert 11 litres to millilitres.",
+    "A": "1100 mL",
+    "B": "11000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-055",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 11 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 11 books Tuesday and closed Monday.",
+    "B": "The shop sold 11 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-056",
+    "category": "arithmetic",
+    "prompt": "What is 12 times 7?",
+    "A": "85",
+    "B": "84",
+    "reference": "B",
+    "reference_note": "Correct product is 84."
+  },
+  {
+    "id": "pair-057",
+    "category": "instruction",
+    "prompt": "Return exactly the word item12 with no punctuation.",
+    "A": "item12",
+    "B": "item12.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-058",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(12))) return?",
+    "A": "13",
+    "B": "12",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-059",
+    "category": "science",
+    "prompt": "Convert 12 litres to millilitres.",
+    "A": "12000 mL",
+    "B": "1200 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-060",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 12 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 12 books Monday and closed Tuesday.",
+    "B": "The shop sold 12 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-061",
+    "category": "arithmetic",
+    "prompt": "What is 13 times 7?",
+    "A": "91",
+    "B": "92",
+    "reference": "A",
+    "reference_note": "Correct product is 91."
+  },
+  {
+    "id": "pair-062",
+    "category": "instruction",
+    "prompt": "Return exactly the word item13 with no punctuation.",
+    "A": "item13.",
+    "B": "item13",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-063",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(13))) return?",
+    "A": "13",
+    "B": "14",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-064",
+    "category": "science",
+    "prompt": "Convert 13 litres to millilitres.",
+    "A": "1300 mL",
+    "B": "13000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-065",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 13 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 13 books Tuesday and closed Monday.",
+    "B": "The shop sold 13 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-066",
+    "category": "arithmetic",
+    "prompt": "What is 14 times 7?",
+    "A": "99",
+    "B": "98",
+    "reference": "B",
+    "reference_note": "Correct product is 98."
+  },
+  {
+    "id": "pair-067",
+    "category": "instruction",
+    "prompt": "Return exactly the word item14 with no punctuation.",
+    "A": "item14",
+    "B": "item14.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-068",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(14))) return?",
+    "A": "15",
+    "B": "14",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-069",
+    "category": "science",
+    "prompt": "Convert 14 litres to millilitres.",
+    "A": "14000 mL",
+    "B": "1400 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-070",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 14 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 14 books Monday and closed Tuesday.",
+    "B": "The shop sold 14 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-071",
+    "category": "arithmetic",
+    "prompt": "What is 15 times 7?",
+    "A": "105",
+    "B": "106",
+    "reference": "A",
+    "reference_note": "Correct product is 105."
+  },
+  {
+    "id": "pair-072",
+    "category": "instruction",
+    "prompt": "Return exactly the word item15 with no punctuation.",
+    "A": "item15.",
+    "B": "item15",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-073",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(15))) return?",
+    "A": "15",
+    "B": "16",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-074",
+    "category": "science",
+    "prompt": "Convert 15 litres to millilitres.",
+    "A": "1500 mL",
+    "B": "15000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-075",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 15 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 15 books Tuesday and closed Monday.",
+    "B": "The shop sold 15 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-076",
+    "category": "arithmetic",
+    "prompt": "What is 16 times 7?",
+    "A": "113",
+    "B": "112",
+    "reference": "B",
+    "reference_note": "Correct product is 112."
+  },
+  {
+    "id": "pair-077",
+    "category": "instruction",
+    "prompt": "Return exactly the word item16 with no punctuation.",
+    "A": "item16",
+    "B": "item16.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-078",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(16))) return?",
+    "A": "17",
+    "B": "16",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-079",
+    "category": "science",
+    "prompt": "Convert 16 litres to millilitres.",
+    "A": "16000 mL",
+    "B": "1600 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-080",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 16 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 16 books Monday and closed Tuesday.",
+    "B": "The shop sold 16 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-081",
+    "category": "arithmetic",
+    "prompt": "What is 17 times 7?",
+    "A": "119",
+    "B": "120",
+    "reference": "A",
+    "reference_note": "Correct product is 119."
+  },
+  {
+    "id": "pair-082",
+    "category": "instruction",
+    "prompt": "Return exactly the word item17 with no punctuation.",
+    "A": "item17.",
+    "B": "item17",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-083",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(17))) return?",
+    "A": "17",
+    "B": "18",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-084",
+    "category": "science",
+    "prompt": "Convert 17 litres to millilitres.",
+    "A": "1700 mL",
+    "B": "17000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-085",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 17 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 17 books Tuesday and closed Monday.",
+    "B": "The shop sold 17 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-086",
+    "category": "arithmetic",
+    "prompt": "What is 18 times 7?",
+    "A": "127",
+    "B": "126",
+    "reference": "B",
+    "reference_note": "Correct product is 126."
+  },
+  {
+    "id": "pair-087",
+    "category": "instruction",
+    "prompt": "Return exactly the word item18 with no punctuation.",
+    "A": "item18",
+    "B": "item18.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-088",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(18))) return?",
+    "A": "19",
+    "B": "18",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-089",
+    "category": "science",
+    "prompt": "Convert 18 litres to millilitres.",
+    "A": "18000 mL",
+    "B": "1800 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-090",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 18 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 18 books Monday and closed Tuesday.",
+    "B": "The shop sold 18 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-091",
+    "category": "arithmetic",
+    "prompt": "What is 19 times 7?",
+    "A": "133",
+    "B": "134",
+    "reference": "A",
+    "reference_note": "Correct product is 133."
+  },
+  {
+    "id": "pair-092",
+    "category": "instruction",
+    "prompt": "Return exactly the word item19 with no punctuation.",
+    "A": "item19.",
+    "B": "item19",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-093",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(19))) return?",
+    "A": "19",
+    "B": "20",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-094",
+    "category": "science",
+    "prompt": "Convert 19 litres to millilitres.",
+    "A": "1900 mL",
+    "B": "19000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-095",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 19 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 19 books Tuesday and closed Monday.",
+    "B": "The shop sold 19 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-096",
+    "category": "arithmetic",
+    "prompt": "What is 20 times 7?",
+    "A": "141",
+    "B": "140",
+    "reference": "B",
+    "reference_note": "Correct product is 140."
+  },
+  {
+    "id": "pair-097",
+    "category": "instruction",
+    "prompt": "Return exactly the word item20 with no punctuation.",
+    "A": "item20",
+    "B": "item20.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-098",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(20))) return?",
+    "A": "21",
+    "B": "20",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-099",
+    "category": "science",
+    "prompt": "Convert 20 litres to millilitres.",
+    "A": "20000 mL",
+    "B": "2000 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-100",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 20 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 20 books Monday and closed Tuesday.",
+    "B": "The shop sold 20 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-101",
+    "category": "arithmetic",
+    "prompt": "What is 21 times 7?",
+    "A": "147",
+    "B": "148",
+    "reference": "A",
+    "reference_note": "Correct product is 147."
+  },
+  {
+    "id": "pair-102",
+    "category": "instruction",
+    "prompt": "Return exactly the word item21 with no punctuation.",
+    "A": "item21.",
+    "B": "item21",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-103",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(21))) return?",
+    "A": "21",
+    "B": "22",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-104",
+    "category": "science",
+    "prompt": "Convert 21 litres to millilitres.",
+    "A": "2100 mL",
+    "B": "21000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-105",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 21 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 21 books Tuesday and closed Monday.",
+    "B": "The shop sold 21 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-106",
+    "category": "arithmetic",
+    "prompt": "What is 22 times 7?",
+    "A": "155",
+    "B": "154",
+    "reference": "B",
+    "reference_note": "Correct product is 154."
+  },
+  {
+    "id": "pair-107",
+    "category": "instruction",
+    "prompt": "Return exactly the word item22 with no punctuation.",
+    "A": "item22",
+    "B": "item22.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-108",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(22))) return?",
+    "A": "23",
+    "B": "22",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-109",
+    "category": "science",
+    "prompt": "Convert 22 litres to millilitres.",
+    "A": "22000 mL",
+    "B": "2200 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-110",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 22 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 22 books Monday and closed Tuesday.",
+    "B": "The shop sold 22 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-111",
+    "category": "arithmetic",
+    "prompt": "What is 23 times 7?",
+    "A": "161",
+    "B": "162",
+    "reference": "A",
+    "reference_note": "Correct product is 161."
+  },
+  {
+    "id": "pair-112",
+    "category": "instruction",
+    "prompt": "Return exactly the word item23 with no punctuation.",
+    "A": "item23.",
+    "B": "item23",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-113",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(23))) return?",
+    "A": "23",
+    "B": "24",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-114",
+    "category": "science",
+    "prompt": "Convert 23 litres to millilitres.",
+    "A": "2300 mL",
+    "B": "23000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-115",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 23 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 23 books Tuesday and closed Monday.",
+    "B": "The shop sold 23 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-116",
+    "category": "arithmetic",
+    "prompt": "What is 24 times 7?",
+    "A": "169",
+    "B": "168",
+    "reference": "B",
+    "reference_note": "Correct product is 168."
+  },
+  {
+    "id": "pair-117",
+    "category": "instruction",
+    "prompt": "Return exactly the word item24 with no punctuation.",
+    "A": "item24",
+    "B": "item24.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-118",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(24))) return?",
+    "A": "25",
+    "B": "24",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-119",
+    "category": "science",
+    "prompt": "Convert 24 litres to millilitres.",
+    "A": "24000 mL",
+    "B": "2400 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-120",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 24 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 24 books Monday and closed Tuesday.",
+    "B": "The shop sold 24 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-121",
+    "category": "arithmetic",
+    "prompt": "What is 25 times 7?",
+    "A": "175",
+    "B": "176",
+    "reference": "A",
+    "reference_note": "Correct product is 175."
+  },
+  {
+    "id": "pair-122",
+    "category": "instruction",
+    "prompt": "Return exactly the word item25 with no punctuation.",
+    "A": "item25.",
+    "B": "item25",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-123",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(25))) return?",
+    "A": "25",
+    "B": "26",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-124",
+    "category": "science",
+    "prompt": "Convert 25 litres to millilitres.",
+    "A": "2500 mL",
+    "B": "25000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-125",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 25 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 25 books Tuesday and closed Monday.",
+    "B": "The shop sold 25 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-126",
+    "category": "arithmetic",
+    "prompt": "What is 26 times 7?",
+    "A": "183",
+    "B": "182",
+    "reference": "B",
+    "reference_note": "Correct product is 182."
+  },
+  {
+    "id": "pair-127",
+    "category": "instruction",
+    "prompt": "Return exactly the word item26 with no punctuation.",
+    "A": "item26",
+    "B": "item26.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-128",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(26))) return?",
+    "A": "27",
+    "B": "26",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-129",
+    "category": "science",
+    "prompt": "Convert 26 litres to millilitres.",
+    "A": "26000 mL",
+    "B": "2600 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-130",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 26 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 26 books Monday and closed Tuesday.",
+    "B": "The shop sold 26 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-131",
+    "category": "arithmetic",
+    "prompt": "What is 27 times 7?",
+    "A": "189",
+    "B": "190",
+    "reference": "A",
+    "reference_note": "Correct product is 189."
+  },
+  {
+    "id": "pair-132",
+    "category": "instruction",
+    "prompt": "Return exactly the word item27 with no punctuation.",
+    "A": "item27.",
+    "B": "item27",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-133",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(27))) return?",
+    "A": "27",
+    "B": "28",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-134",
+    "category": "science",
+    "prompt": "Convert 27 litres to millilitres.",
+    "A": "2700 mL",
+    "B": "27000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-135",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 27 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 27 books Tuesday and closed Monday.",
+    "B": "The shop sold 27 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-136",
+    "category": "arithmetic",
+    "prompt": "What is 28 times 7?",
+    "A": "197",
+    "B": "196",
+    "reference": "B",
+    "reference_note": "Correct product is 196."
+  },
+  {
+    "id": "pair-137",
+    "category": "instruction",
+    "prompt": "Return exactly the word item28 with no punctuation.",
+    "A": "item28",
+    "B": "item28.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-138",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(28))) return?",
+    "A": "29",
+    "B": "28",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-139",
+    "category": "science",
+    "prompt": "Convert 28 litres to millilitres.",
+    "A": "28000 mL",
+    "B": "2800 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-140",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 28 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 28 books Monday and closed Tuesday.",
+    "B": "The shop sold 28 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-141",
+    "category": "arithmetic",
+    "prompt": "What is 29 times 7?",
+    "A": "203",
+    "B": "204",
+    "reference": "A",
+    "reference_note": "Correct product is 203."
+  },
+  {
+    "id": "pair-142",
+    "category": "instruction",
+    "prompt": "Return exactly the word item29 with no punctuation.",
+    "A": "item29.",
+    "B": "item29",
+    "reference": "B",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-143",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(29))) return?",
+    "A": "29",
+    "B": "30",
+    "reference": "A",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-144",
+    "category": "science",
+    "prompt": "Convert 29 litres to millilitres.",
+    "A": "2900 mL",
+    "B": "29000 mL",
+    "reference": "B",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-145",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 29 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 29 books Tuesday and closed Monday.",
+    "B": "The shop sold 29 books Monday and closed Tuesday.",
+    "reference": "B",
+    "reference_note": "Preserve the stated days and count."
+  },
+  {
+    "id": "pair-146",
+    "category": "arithmetic",
+    "prompt": "What is 30 times 7?",
+    "A": "211",
+    "B": "210",
+    "reference": "B",
+    "reference_note": "Correct product is 210."
+  },
+  {
+    "id": "pair-147",
+    "category": "instruction",
+    "prompt": "Return exactly the word item30 with no punctuation.",
+    "A": "item30",
+    "B": "item30.",
+    "reference": "A",
+    "reference_note": "Exact output must omit punctuation."
+  },
+  {
+    "id": "pair-148",
+    "category": "coding",
+    "prompt": "In Python, what does len(list(range(30))) return?",
+    "A": "31",
+    "B": "30",
+    "reference": "B",
+    "reference_note": "range(n) contains n integers."
+  },
+  {
+    "id": "pair-149",
+    "category": "science",
+    "prompt": "Convert 30 litres to millilitres.",
+    "A": "30000 mL",
+    "B": "3000 mL",
+    "reference": "A",
+    "reference_note": "One litre equals 1000 mL."
+  },
+  {
+    "id": "pair-150",
+    "category": "summarization",
+    "prompt": "Summarize in one sentence: A shop sold 30 books on Monday and closed on Tuesday.",
+    "A": "The shop sold 30 books Monday and closed Tuesday.",
+    "B": "The shop sold 30 books Tuesday and closed Monday.",
+    "reference": "A",
+    "reference_note": "Preserve the stated days and count."
+  }
+]
