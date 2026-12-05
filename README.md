@@ -88,3 +88,7 @@ This is a trusted-local-user prototype bound to loopback, not a secure multi-use
 ## Continuous integration
 
 All 25 tests passed on both Windows and Ubuntu using Python 3.12. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
+
+## Experimental extension
+
+[Add pairwise chance-corrected agreement and disagreement reports](docs/agreement-analysis.md). This opt-in extension retains the original benchmark and reports. Personal validation tasks are pending; no new real-model or human results are claimed.
