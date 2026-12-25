@@ -13,3 +13,8 @@ venv/
 *.db-shm
 *.jsonl
 *.zip
+
+!prefstudio/static/sample.jsonl
+build/
+dist/
+*.egg-info/
