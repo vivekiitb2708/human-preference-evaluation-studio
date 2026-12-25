@@ -1,0 +1,22 @@
+# STUDIO_DOMAIN=labels.example.com docker compose -f deploy/compose.yaml up -d --build
+# Then: docker compose -f deploy/compose.yaml logs studio   (shows the setup code)
+services:
+  studio:
+    build: {context: .., dockerfile: deploy/Dockerfile}
+    environment:
+      PREFSTUDIO_PUBLIC_URL: https://${STUDIO_DOMAIN:?set STUDIO_DOMAIN}
+    volumes: ["studio-data:/data"]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  web:
+    image: caddy:2
+    command: caddy reverse-proxy --from ${STUDIO_DOMAIN} --to studio:8010
+    ports: ["80:80", "443:443"]
+    volumes: ["caddy-data:/data"]
+    restart: unless-stopped
+volumes:
+  studio-data:
+  caddy-data:

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prefstudio"
+description = "Self-hosted preference labelling: upload, blind review, settle disagreements, export for DPO and KTO"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dynamic = ["version"]
+dependencies = []
+
+[project.scripts]
+prefstudio = "prefstudio.__main__:main"
+
+[project.urls]
+Source = "https://github.com/vivekiitb2708/human-preference-evaluation-studio"
+
+[tool.setuptools]
+packages = ["prefstudio", "prefstudio.static"]
+
+[tool.setuptools.dynamic]
+version = {attr = "prefstudio.__version__"}
+
+[tool.setuptools.package-data]
+"prefstudio.static" = ["*"]
